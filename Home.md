@@ -1,0 +1,8 @@
+Phi2 es un producto educativo que tiene como objetivo poder controlar dispositivos externos o puertos GPIO con python al estilo de RaspBerry pero utilizando un arduino nano. En nuestra escuela (EET Nro.1  Rojas BA Argentina) utilizamos python como lenguaje de iniciacion en programacion para alumnos de tercer año(15 años), uno de los inconvenientes que encontramos fue poder controlar puertos gpio desde una pc. Las soluciones posibles era utilizar raspberry(demasiado caro para nuestra escuela publica) o pasar directamente a arduino lo cual nos generaba salir de  python. Esta ultima posibilidad fue desechada porque si bien arduino tiene una curva de aprendizaje alta, es decir es facil de aprender, tambien nos ocurria que tiene un techo demasiado bajo, es decir teniendo en cuenta el perfil de nuestra carrera que es formar desarrolladores de softwares, rapidamente nos encontramos con las limitaciones de arduino propias de una plataforma poropia de microcontraloador. 
+Por eso decidimos crear phi2, una libreria para python que utilice arduino en forma transparente, es decir nuestros alumnos siguen utilizando pyton(un lenguaje de alto nivel con todas las posibilidades que ello implica) pero con la posibilidad de manejar gpio desde una pc.
+El proyecto esta en su etapa experimental siendo usado por primera vez este año 2018 y los resultados fueron excelentes, los chicos programaron todo en phyton(tkinter) un sistema de semaforos de dos vias con control por interfaz grafica y un sistema de apertura de puertas de salones.
+Esperamos les sea de utilidad y cualquier recomendacion o consulta estamos a su disposicion 
+
+
+
+   
